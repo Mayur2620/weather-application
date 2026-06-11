@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8" />
+  <link rel="stylesheet" href="css/style.css" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link href="https://unpkg.com/boxicons@2.0.9/css/boxicons.min.css" rel="stylesheet" />
+  <link rel="icon" href="icons/icon3.png" />
+  <title>Weather State</title>
+</head>
+<body>
+  <main class="app-shell">
+    <div class="bg-orb orb-one"></div>
+    <div class="bg-orb orb-two"></div>
+    <div class="bg-orb orb-three"></div>
+
+    <div class="wrapper">
+      <section class="phone-card">
+        <section class="input-part">
+          <p class="info-txt"></p>
+          <div class="content">
+            <input
+              type="text"
+              spellcheck="false"
+              placeholder="Enter City Name"
+              required
+            />
+            <button type="button" class="search-btn">Search City</button>
+          </div>
+        </section>
+
+        <section class="weather-part">
+          <div class="hero-panel">
+            <div class="hero-copy">
+              <div class="location">
+                <i class="bx bx-map"></i>
+                <span>Search for a city</span>
+              </div>
+              <div class="temp">
+                <span class="numb">19</span>
+                <span class="deg">&deg;</span>C
+              </div>
+              <div class="weather">Mostly Clear</div>
+              <div class="temp-range">H:<span class="high-temp">24</span>&deg; L:<span class="low-temp">18</span>&deg;</div>
+              <div class="date-time">Friday, April 9</div>
+            </div>
+            <div class="hero-visual">
+              <div class="moon-glow"></div>
+              <img src="icons/cloud.svg" alt="Weather Icon" />
+              <div class="house-glow"></div>
+            </div>
+          </div>
+
+          <section class="bottom-details">
+            <div class="column feels">
+              <i class="bx bxs-thermometer"></i>
+              <div class="details">
+                <label>Feels Like</label>
+                <div class="temp">
+                  <span class="numb-2">20</span>
+                  <span class="deg">&deg;</span>C
+                </div>
+              </div>
+            </div>
+            <div class="column humidity">
+              <i class="bx bxs-droplet-half"></i>
+              <div class="details">
+                <label>Humidity</label>
+                <span>68%</span>
+              </div>
+            </div>
+            <div class="column wind">
+              <i class="bx bx-wind"></i>
+              <div class="details">
+                <label>Wind</label>
+                <span>9.7 km/h</span>
+              </div>
+            </div>
+          </section>
+        </section>
+      </section>
+
+      <aside class="side-panel">
+        <article class="metric-card air-quality">
+          <span class="card-label">Air Quality</span>
+          <strong class="air-quality-value">3-Low Health Risk</strong>
+          <div class="progress-line"></div>
+          <span class="card-foot">See more</span>
+        </article>
+
+        <div class="metric-grid">
+          <article class="metric-card">
+            <span class="card-label">Wind</span>
+            <strong class="wind-value">9.7 km/h</strong>
+            <span class="metric-note">Live wind speed</span>
+          </article>
+          <article class="metric-card">
+            <span class="card-label">Humidity</span>
+            <strong class="rainfall-value">68%</strong>
+            <span class="metric-note">Current humidity</span>
+          </article>
+        </div>
+
+        <section class="preview-stack">
+          <article class="preview-card" data-city-query="Montreal,CA">
+            <div>
+              <strong class="preview-temp">19&deg;</strong>
+              <span class="preview-city">Montreal, Canada</span>
+            </div>
+            <img class="preview-icon" src="icons/rain.svg" alt="Preview weather icon" />
+          </article>
+          <article class="preview-card" data-city-query="Toronto,CA">
+            <div>
+              <strong class="preview-temp">20&deg;</strong>
+              <span class="preview-city">Toronto, Canada</span>
+            </div>
+            <img class="preview-icon" src="icons/cloud.svg" alt="Preview weather icon" />
+          </article>
+          <article class="preview-card" data-city-query="Tokyo,JP">
+            <div>
+              <strong class="preview-temp">13&deg;</strong>
+              <span class="preview-city">Tokyo, Japan</span>
+            </div>
+            <img class="preview-icon" src="icons/rain.svg" alt="Preview weather icon" />
+          </article>
+          <article class="preview-card" data-city-query="Nashville,US">
+            <div>
+              <strong class="preview-temp">23&deg;</strong>
+              <span class="preview-city">Nashville, United States</span>
+            </div>
+            <img class="preview-icon" src="icons/storm.svg" alt="Preview weather icon" />
+          </article>
+        </section>
+      </aside>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
